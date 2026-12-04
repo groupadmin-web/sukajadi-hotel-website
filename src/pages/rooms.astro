@@ -138,7 +138,6 @@ const defaultBookingMap: Record<string, string> = {
         room.room_gallery3,
       ].filter(Boolean);
       const bookingUrl =
-        room.booking_url ||
         defaultBookingMap[room.title] ||
         "https://booking.sukajadihotel.com/";
 
