@@ -1,10 +1,5 @@
 # public/.pages.yml # ROOT LEVEL MEDIA ENGINE MANAGERS
 
-backend:
-  name: github
-  repo: groupadmin-web/sukajadi-hotel-website
-  branch: {{CF_PAGES_BRANCH}} # 🟢 Dynamically switches branches based on the domain!
-  
 media:
   input: public/images
   output: /images
@@ -315,8 +310,8 @@ content:
         default: "Find quick answers about our luxury accommodations, boutique booking terms, and heritage convention spaces."
       - name: faqs
         label: "Manage Question & Answer List Entries"
-        type: object  # 🟢 Aligned configuration layer directly to Mutiara's PagesCMS fix parameters
-        list: true    # 🟢 Stripped out the broken sub-field mapping variables
+        type: object
+        list: true
         fields:
           - name: question
             label: "Guest Question Text String"
